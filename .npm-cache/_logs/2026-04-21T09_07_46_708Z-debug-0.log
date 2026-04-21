@@ -1,0 +1,16 @@
+0 verbose cli D:\node.exe D:\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:D:\node_modules\npm\npmrc
+4 silly config load:file:D:\.npmrc
+5 silly config load:file:C:\Users\20122\.npmrc
+6 silly config load:file:C:\Users\%USERNAME%\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm create vite@latest . --template vue
+8 verbose argv "create" "vite@latest" "." "--" "--template" "vue"
+9 verbose logfile logs-max:10 dir:D:\AAA-workPlace\p5\.npm-cache\_logs\2026-04-21T09_07_46_708Z-
+10 verbose logfile D:\AAA-workPlace\p5\.npm-cache\_logs\2026-04-21T09_07_46_708Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET 200 https://registry.npmjs.org/create-vite 863ms (cache miss)
+14 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+15 http fetch GET 200 https://registry.npmjs.org/npm 1429ms
