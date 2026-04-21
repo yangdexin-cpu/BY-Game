@@ -118,7 +118,7 @@
       </div>
     </div>
 
-    <div v-else-if="gameState === 'playing'" class="playing-screen">
+    <div v-else-if="gameState === 'playing' || gameState === 'paused'" class="playing-screen">
       <div class="game-header">
         <div class="left-info">
           <div class="timer">
@@ -172,7 +172,7 @@
       </div>
       
       <div class="game-controls">
-        <button class="pause-btn" @click="pauseGame">
+        <button class="pause-btn" @click="gameState === 'paused' ? resumeGame() : pauseGame()">
           {{ gameState === 'paused' ? '▶️ 继续' : '⏸️ 暂停' }}
         </button>
         <button class="quit-btn" @click="confirmQuit">
@@ -185,18 +185,18 @@
         <p>避开 <span class="white-tip">白色方块</span></p>
         <p>连续正确获得 <span class="combo-tip">连击加成</span></p>
       </div>
-    </div>
-
-    <div v-else-if="gameState === 'paused'" class="pause-overlay">
-      <div class="pause-panel">
-        <h2>游戏暂停</h2>
-        <div class="pause-buttons">
-          <button class="resume-btn" @click="resumeGame">
-            ▶️ 继续游戏
-          </button>
-          <button class="quit-pause-btn" @click="confirmQuit">
-            🚪 退出游戏
-          </button>
+      
+      <div v-if="gameState === 'paused'" class="pause-overlay">
+        <div class="pause-panel">
+          <h2>游戏暂停</h2>
+          <div class="pause-buttons">
+            <button class="resume-btn" @click="resumeGame">
+              ▶️ 继续游戏
+            </button>
+            <button class="quit-pause-btn" @click="confirmQuit">
+              🚪 退出游戏
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -1005,6 +1005,7 @@ onUnmounted(() => {
 
 .playing-screen {
   text-align: center;
+  position: relative;
 }
 
 .game-header {
