@@ -289,16 +289,16 @@ const difficultySettings = {
 }
 
 const levelConfigs = [
-  { target: 10, interval: 1000, lifetime: 2500, time: 30 },
-  { target: 15, interval: 900, lifetime: 2400, time: 30 },
-  { target: 20, interval: 800, lifetime: 2300, time: 30 },
-  { target: 25, interval: 700, lifetime: 2200, time: 30 },
-  { target: 30, interval: 600, lifetime: 2100, time: 30 },
-  { target: 40, interval: 500, lifetime: 2000, time: 30 },
-  { target: 50, interval: 450, lifetime: 1900, time: 30 },
-  { target: 60, interval: 400, lifetime: 1800, time: 30 },
-  { target: 75, interval: 350, lifetime: 1700, time: 30 },
-  { target: 100, interval: 300, lifetime: 1500, time: 30 }
+  { target: 10, baseInterval: 1000, blockLifetime: 2500, time: 30 },
+  { target: 15, baseInterval: 900, blockLifetime: 2400, time: 30 },
+  { target: 20, baseInterval: 800, blockLifetime: 2300, time: 30 },
+  { target: 25, baseInterval: 700, blockLifetime: 2200, time: 30 },
+  { target: 30, baseInterval: 600, blockLifetime: 2100, time: 30 },
+  { target: 40, baseInterval: 500, blockLifetime: 2000, time: 30 },
+  { target: 50, baseInterval: 450, blockLifetime: 1900, time: 30 },
+  { target: 60, baseInterval: 400, blockLifetime: 1800, time: 30 },
+  { target: 75, baseInterval: 350, blockLifetime: 1700, time: 30 },
+  { target: 100, baseInterval: 300, blockLifetime: 1500, time: 30 }
 ]
 
 const themes = [
